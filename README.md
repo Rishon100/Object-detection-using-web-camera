@@ -19,8 +19,3 @@ This project uses YOLOv4 and OpenCV to perform real-time object detection using 
 - yolov4.weights
 - yolov4.cfg
 - coco.names
-
-## Run the Program
-
-```bash
-python filename.py
